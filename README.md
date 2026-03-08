@@ -1,9 +1,9 @@
-# 🚀 CDV04 – Custom Cover Letter Project
+# 🚀 CDV04 – Custom Cover Letter for a Junior React Developer Role
 
-## Student Information
+##  Information
 Name: Sijabulile Ncube  
 Course: CodeSpace Software Development  
-Project: CDV04 – Crafting Your Custom Cover Letter  
+Project: CDV04 – Crafting a Custom Cover Letter  
 Role Applied For: Junior React Developer  
 Company: Vulindlela  
 
